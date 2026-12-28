@@ -16,7 +16,6 @@ print(type(cgpa))
 print(type(know_python))
 
 
-Concept: Arithmetic operators and user input.
 
 num1 = float(input("Enter first number: "))
 num2 = float(input("Enter second number: "))
@@ -33,7 +32,6 @@ else:
     print("Division is not possible")
 
 
-Concept: Conditional statements (if, elif, else).
 
 marks = int(input("Enter your marks: "))
 if marks<0 or marks>100:
@@ -49,8 +47,6 @@ elif marks >= 60:
 else:
     print("Grade F")
 
-
-Concepts: Loops, conditions and logical thinking.
 
 num = int(input("Enter a number: "))
 if num <= 1:
@@ -69,3 +65,29 @@ else:
 print("\nMultiplication Table")
 for i in range(1,11):
     print(num,"x",i,"=",num*i)
+
+
+
+marks = [85,75,38,90,65]
+
+total  = sum(marks)
+average = total/len(marks)
+
+highest = max(marks)
+lowest = min(marks)
+
+passed = 0
+
+for mark in marks:
+    if mark >=40:
+        passed += 1
+
+print("Student Marks:", marks)
+print("Total Marks:", total)
+print("Average Marks:", average)
+print("Highest Marks:", highest)
+print("Lowest Marks:", lowest)
+print("Number of Students Passed:", passed)
+
+
+
